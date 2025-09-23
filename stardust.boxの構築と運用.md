@@ -133,10 +133,58 @@ stardust✨stardust:/var/www/blog/src$ git -C themes/LoveIt checkout v0.3.0
 stardust✨stardust:/var/www/blog/src$ /usr/local/bin/hugo --minify -d /var/www/blog/public
 ```
 
+## Nginxの設定を行う
 
+```
+stardust✨stardust:~$ sudo systemctl start nginx
+stardust✨stardust:~$ sudo systemctl enable nginx
+stardust✨stardust:~$ sudo tee /etc/nginx/sites-available/blog.conf >/dev/null <<'EOF'
+server {
+    listen 80;
+    listen [::]:80;
+    server_name blog.stardust.box;
 
+    root /var/www/blog/public;
+    index index.html;
 
+    location / {
+        try_files $uri $uri/ =404;
+    }
+    location ~* \.(css|js|png|jpg|jpeg|gif|svg|webp|ico)$ {
+        access_log off;
+        add_header Cache-Control "public, max-age=31536000, immutable";
+        try_files $uri =404;
+    }
+}
+stardust✨stardust:~$ sudo ln -sf /etc/nginx/sites-available/blog.conf /etc/nginx/sites-enabled/blog.conf
+stardust✨stardust:~$ sudo nginx -t && sudo systemctl reload nginx
+```
 
+## Lets Encryptを使用してHTTPS化する
+
+```
+stardust✨stardust:~$ sudo apt install -y certbot python3-certbot-nginx
+stardust✨stardust:~$ sudo certbot --nginx -d blog.stardust.box
+```
+
+## Hugoで最初の投稿を作成する
+
+```
+stardust✨stardust:/var/www/blog/src$ mkdir -p content/posts
+stardust✨stardust:/var/www/blog/src$ mkdir -p archetypes
+stardust✨stardust:/var/www/blog/src$ tee archetypes/posts.md >/dev/null <<'EOF'
+---
+title: "{{ replace .Name "-" " " | title }}"
+date: {{ .Date }}
+draft: true
+tags: []
+categories: []
+description: ""
+---
+EOF
+stardust✨stardust:/var/www/blog/src$ hugo new posts/20250923/Hello-World.md
+Content "/var/www/blog/src/content/posts/20250923/Hello-World.md" created
+```
 
 
 
