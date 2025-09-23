@@ -57,6 +57,8 @@ Hi AstarPunks! You've successfully authenticated, but GitHub does not provide sh
 
 # Hugoでブログを構築する
 
+## 必要なパッケージのインストール
+
 ```
 stardust✨stardust:~$ sudo apt install -y nginx git curl
 stardust✨stardust:~$ wget https://github.com/gohugoio/hugo/releases/download/v0.150.0/hugo_0.150.0_linux-amd64.deb
@@ -64,6 +66,21 @@ stardust✨stardust:~$ sudo apt install ./hugo_0.150.0_linux-amd64.deb
 stardust✨stardust:~$ hugo version
 hugo v0.150.0-3f5473b7d4e7377e807290c3acc89feeef1aaa71 linux/amd64 BuildDate=2025-09-08T13:01:12Z VendorInfo=gohugoio
 ```
+
+## ブログ公開用ディレクトリを作成する
+
+```
+stardust✨stardust:~$ sudo mkdir -p /var/www/blog
+stardust✨stardust:~$ echo $USER
+stardust
+stardust✨stardust:~$ sudo chown -R $USER:$USER /var/www/blog
+stardust✨stardust:~$ cd /var/www/blog
+stardust✨stardust:/var/www/blog$ git clone git@github.com:AstarPunks/blog.stardust.box.git src
+Cloning into 'src'...
+warning: You appear to have cloned an empty repository.
+stardust✨stardust:/var/www/blog$ cd src/
+```
+
 
 
 
