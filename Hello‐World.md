@@ -13,3 +13,12 @@ flowchart LR
     Users["Users / dApps / Wallets"] -->|"eth_* JSON-RPC (8545/8546)"| OPGeth
 
 ```
+
+```mermaid
+graph LR;
+    A[Hard edge] -->|Link text| B(Round edge)
+    B --> C{Decision}
+    C -->|One| D[Result one]
+    C -->|Two| E[Result two]
+```
+
