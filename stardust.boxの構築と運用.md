@@ -127,6 +127,13 @@ stardust✨stardust:/var/www/blog/src$ git -C themes/LoveIt fetch --tags
 stardust✨stardust:/var/www/blog/src$ git -C themes/LoveIt checkout v0.3.0
 ```
 
+## Hugoをデプロイする
+
+```
+stardust✨stardust:/var/www/blog/src$ /usr/local/bin/hugo --minify -d /var/www/blog/public
+```
+
+
 
 
 
