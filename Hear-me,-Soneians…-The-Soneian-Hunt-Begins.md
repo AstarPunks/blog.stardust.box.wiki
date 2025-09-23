@@ -53,6 +53,10 @@ The future is hidden her[e].
 
  * https://x.com/a1ivebatman/status/1970142414280012048
 
+```
+from: everalive 
+```
+
 
 
 
