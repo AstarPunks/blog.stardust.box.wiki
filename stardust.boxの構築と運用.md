@@ -37,5 +37,8 @@ root@stardust:~# chown -R stardust:stardust /home/stardust
 root@stardust:~# deluser --remove-home admin
 ```
 
+# Hugoでブログを構築する
+
+
 
 
