@@ -191,16 +191,24 @@ Content "/var/www/blog/src/content/posts/20250923/Hello-World.md" created
 ```
 stardust✨stardust:~$ git clone https://github.com/anyenv/anyenv ~/.anyenv
 stardust✨stardust:~$ echo 'export PATH="$HOME/.anyenv/bin:$PATH"' >> ~/.bashrc
+stardust✨stardust:~$ echo 'eval "$(anyenv init -)"' >> ~/.bashrc
 stardust✨stardust:~$ exec $SHELL -l
 stardust✨stardust:~$ anyenv -v
-anyenv 1.1.5-1-g5c58783
 stardust✨stardust:~$ anyenv install --init
+stardust✨stardust:~$ anyenv --version
+anyenv 1.1.5-1-g5c58783
+```
+
+# pyenvのインストール
+
+```
+stardust✨stardust:~$ sudo apt-get install gcc make libbz2-dev libreadline-dev libssl-dev zlib1g-dev libsqlite3-dev libffi-dev liblzma-dev
+stardust✨stardust:~$ anyenv install pyenv
 stardust✨stardust:~$ exec $SHELL -l
+stardust✨stardust:~$ pyenv install 3.13.7
 ```
 
 
-
-# Python開発環境の構築
 
 
 
