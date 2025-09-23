@@ -37,7 +37,34 @@ root@stardust:~# chown -R stardust:stardust /home/stardust
 root@stardust:~# deluser --remove-home admin
 ```
 
+# stardust.boxとgithub.comの連携をする
+
+```
+stardust✨stardust:~$ ssh-keygen -t ed25519 -f ~/.ssh/git@stardust.box.key -C "git@stardust.box"
+┌──(stardust✨stardust)-[~]
+└─$ cat <<'EOF' >> ~/.ssh/config
+Host github.com
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/git@stardust.box.key
+  IdentitiesOnly yes
+EOF
+
+┌──(stardust✨stardust)-[~]
+└─$ chmod 600 ~/.ssh/config
+```
+
+
+
 # Hugoでブログを構築する
+
+```
+stardust✨stardust:~$ sudo apt install -y nginx git curl
+stardust✨stardust:~$ wget https://github.com/gohugoio/hugo/releases/download/v0.150.0/hugo_0.150.0_linux-amd64.deb
+stardust✨stardust:~$ sudo apt install ./hugo_0.150.0_linux-amd64.deb 
+```
+
+
 
 
 
