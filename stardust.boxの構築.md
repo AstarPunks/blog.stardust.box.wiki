@@ -194,6 +194,8 @@ stardust✨stardust:~$ echo 'export PATH="$HOME/.anyenv/bin:$PATH"' >> ~/.bashrc
 stardust✨stardust:~$ exec $SHELL -l
 stardust✨stardust:~$ anyenv -v
 anyenv 1.1.5-1-g5c58783
+stardust✨stardust:~$ anyenv install --init
+stardust✨stardust:~$ exec $SHELL -l
 ```
 
 
