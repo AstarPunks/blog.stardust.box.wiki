@@ -1,0 +1,35 @@
+ * https://discord.com/channels/1260952177917038725/1410194642607280266/1418633518019252264
+
+```
+📜 Hear me, Soneians… The Soneian Hunt Begins 🔍
+The realm of Soneium stirs with secrets long concealed.
+What seems ordinary may not be what it appears. Hidden paths lie in the shadows, waiting for sharp eyes and restless souls to uncover them.
+
+This is not a journey of chance—it is a trial of wit, patience, and discovery.
+Only those who look beyond the surface will uncover the truth.
+
+-. --- - / .- .-.. .-.. / .. ... / ... .... --- .-- -. / .. -. / - .... . / ..-. .-. .- -- .
+.-.. .- -.-- . .-. ... / .-- .... .. ... .--. . .-. / ... --- -. . .. ..- -- .----. ... / -. .- -- .
+.-.. --- --- -.- / -... . -.-- --- -. -.. / .-- .... .- - / ..-. .. .-. ... - / .- .--. .--. . .- .-. ...
+- .... . / ..-. ..- - ..- .-. . / .. ... / .... .. -.. -.. . -. / .... . .-. .
+
+🌀 A riddle has been set in motion.
+⚡ Clues will be scattered in ways you least expect.
+
+🏆 The first to solve the path will claim a reward worthy of their effort.
+
+📜 A hidden scroll, its seal broken only by truth’s key: [Secret Scroll](https://drive.google.com/file/d/1s8xUt1b-RyBeRacFHeUNrAkoMyXVFC6s/view)
+
+💬 Feel free to talk, share thoughts, and solve this hunt together in ⁠⁠💬︱general
+
+Stay sharp, Soneians. The Guides are watching.
+
+✨ How to Submit Your Revelation ✨
+Once you have uncovered the truth:
+
+1) Make a post on Twitter explaining how you reached the answer, step by step.
+2) Comment on the level of difficulty with the Twitter post.
+3) Tag @soneium, @0xRamz, @a1ivebatman, @tushuu901 in your X post to reveal your devotion.
+4) Include the answer in your post.
+```
+
