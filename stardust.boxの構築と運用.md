@@ -81,6 +81,18 @@ warning: You appear to have cloned an empty repository.
 stardust✨stardust:/var/www/blog$ cd src/
 ```
 
+## blog.stardust.boxへの最初のコミット
+
+```
+stardust✨stardust:/var/www/blog/src$ echo "# blog.stardust.box" >> README.md
+stardust✨stardust:/var/www/blog/src$ git config --global user.name "Stardust"
+stardust✨stardust:/var/www/blog/src$ git config --global user.email "AstarPunks.Web3@gmail.com"
+stardust✨stardust:/var/www/blog/src$ git add README.md
+stardust✨stardust:/var/www/blog/src$ git commit -m "first commit"
+stardust✨stardust:/var/www/blog/src$ git push
+```
+
+
 
 
 
