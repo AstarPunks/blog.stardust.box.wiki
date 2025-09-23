@@ -61,6 +61,8 @@ Hi AstarPunks! You've successfully authenticated, but GitHub does not provide sh
 stardust✨stardust:~$ sudo apt install -y nginx git curl
 stardust✨stardust:~$ wget https://github.com/gohugoio/hugo/releases/download/v0.150.0/hugo_0.150.0_linux-amd64.deb
 stardust✨stardust:~$ sudo apt install ./hugo_0.150.0_linux-amd64.deb 
+stardust✨stardust:~$ hugo version
+hugo v0.150.0-3f5473b7d4e7377e807290c3acc89feeef1aaa71 linux/amd64 BuildDate=2025-09-08T13:01:12Z VendorInfo=gohugoio
 ```
 
 
