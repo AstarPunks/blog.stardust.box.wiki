@@ -49,5 +49,11 @@ The future is hidden her[e].
 未来はここ（に）隠されている。
 ```
 
+## 第二のヒント
+
+ * https://x.com/a1ivebatman/status/1970142414280012048
+
+
+
 
 
