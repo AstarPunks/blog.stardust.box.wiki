@@ -92,6 +92,40 @@ stardust✨stardust:/var/www/blog/src$ git commit -m "first commit"
 stardust✨stardust:/var/www/blog/src$ git push
 ```
 
+## hugoのconfig.tomlを作成する
+
+```
+stardust✨stardust:/var/www/blog/src$ cat > /var/www/blog/src/config.toml <<'EOF'
+baseURL = "https://blog.stardust.box/"
+languageCode = "ja"
+title = "My Blog"
+theme = "LoveIt"
+
+[pagination]
+  pagerSize = 10
+
+[markup]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel   = 4
+    ordered    = false
+
+[params]
+  [params.page.toc]
+    enable     = true
+    keepStatic = true
+    auto       = true
+EOF
+```
+
+## Hugoのテーマをインストールする
+
+```
+stardust✨stardust:/var/www/blog/src$ git submodule add https://github.com/dillonzq/LoveIt.git themes/LoveIt
+stardust✨stardust:/var/www/blog/src$ git submodule update --init --recursive
+stardust✨stardust:/var/www/blog/src$ git -C themes/LoveIt fetch --tags
+stardust✨stardust:/var/www/blog/src$ git -C themes/LoveIt checkout v0.3.0
+```
 
 
 
