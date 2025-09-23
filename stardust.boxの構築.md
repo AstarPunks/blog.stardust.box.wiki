@@ -186,5 +186,20 @@ stardust✨stardust:/var/www/blog/src$ hugo new posts/20250923/Hello-World.md
 Content "/var/www/blog/src/content/posts/20250923/Hello-World.md" created
 ```
 
+# Anyenvのインストール
+
+```
+stardust✨stardust:~$ git clone https://github.com/anyenv/anyenv ~/.anyenv
+stardust✨stardust:~$ echo 'export PATH="$HOME/.anyenv/bin:$PATH"' >> ~/.bashrc
+stardust✨stardust:~$ exec $SHELL -l
+stardust✨stardust:~$ anyenv -v
+anyenv 1.1.5-1-g5c58783
+```
+
+
+
+# Python開発環境の構築
+
+
 
 
