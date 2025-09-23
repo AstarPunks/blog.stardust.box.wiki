@@ -33,3 +33,21 @@ Once you have uncovered the truth:
 4) Include the answer in your post.
 ```
 
+# モールス信号の解読
+
+```
+Not all is shown in the frame. 
+Layers whisper Soneium's name. 
+Look beyond what first appears. 
+The future is hidden her[e].
+```
+
+```
+すべてがフレーム内に示されているわけではない。
+層（レイヤー）が Soneium の名をささやく。
+最初に見えるものの向こう側を見よ。
+未来はここ（に）隠されている。
+```
+
+
+
