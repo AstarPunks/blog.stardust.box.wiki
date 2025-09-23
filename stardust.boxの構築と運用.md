@@ -41,17 +41,16 @@ root@stardust:~# deluser --remove-home admin
 
 ```
 stardust✨stardust:~$ ssh-keygen -t ed25519 -f ~/.ssh/git@stardust.box.key -C "git@stardust.box"
-┌──(stardust✨stardust)-[~]
-└─$ cat <<'EOF' >> ~/.ssh/config
+stardust✨stardust:~$ cat <<'EOF' >> ~/.ssh/config
 Host github.com
   HostName github.com
   User git
   IdentityFile ~/.ssh/git@stardust.box.key
   IdentitiesOnly yes
 EOF
-
-┌──(stardust✨stardust)-[~]
-└─$ chmod 600 ~/.ssh/config
+stardust✨stardust:~$ chmod 600 ~/.ssh/config
+stardust✨stardust:~$ ssh -T github.com
+Hi AstarPunks! You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
 
