@@ -8,4 +8,10 @@
 
 <img width="1018" height="611" alt="image" src="https://github.com/user-attachments/assets/322d6b7b-734d-46ce-a41b-d0fbf8984c1e" />
 
+ * RubyScoreSpamerとEthPingPongをちょっと稼働させた後
+
+<img width="1028" height="616" alt="image" src="https://github.com/user-attachments/assets/10677ea5-b737-4187-93a2-c58f7c66847f" />
+
+<img width="953" height="851" alt="image" src="https://github.com/user-attachments/assets/07452c44-0067-4544-af00-08d0f4efc770" />
+
 
