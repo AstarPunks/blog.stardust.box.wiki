@@ -14,3 +14,5 @@
  * https://hyperfoundation.org/
  * https://www.asterdex.com/en
  * https://www.avantisfi.com/
+ * https://dydx.trade/
+
