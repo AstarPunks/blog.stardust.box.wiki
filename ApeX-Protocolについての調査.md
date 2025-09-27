@@ -5,3 +5,10 @@
  * https://www.apex.exchange/blog
  * https://www.apex.exchange/blog/detail/Perpetuals-Trading-Strategies-Playbook
  * https://apex-pro.gitbook.io/
+
+# 競合
+
+ * https://www.apex.exchange
+ * https://hyperfoundation.org/
+ * https://www.asterdex.com/en
+ * https://www.avantisfi.com/
