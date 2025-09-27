@@ -4,3 +4,4 @@
  * https://www.youtube.com/@apexprotocol/videos
  * https://www.apex.exchange/blog
  * https://www.apex.exchange/blog/detail/Perpetuals-Trading-Strategies-Playbook
+ * https://apex-pro.gitbook.io/
