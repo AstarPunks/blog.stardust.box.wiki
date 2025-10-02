@@ -6,4 +6,6 @@
 
 <img width="1015" height="111" alt="image" src="https://github.com/user-attachments/assets/a0c7eb5f-94a9-4337-bb0c-fc7a1556c894" />
 
+ * https://discord.com/channels/1260952177917038725/1260952178604904522/1423321376986501200
 
+<img width="664" height="148" alt="image" src="https://github.com/user-attachments/assets/61e648cc-5fdb-4c14-a43f-f413cab26e77" />
