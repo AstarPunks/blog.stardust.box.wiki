@@ -18,5 +18,11 @@
 
 <img width="1113" height="159" alt="image" src="https://github.com/user-attachments/assets/24b458a8-c63b-400c-9680-b605b57bc48d" />
 
+ * https://discord.com/channels/1260952177917038725/1260952178604904522/1423325397961015296
+
+<img width="1332" height="88" alt="image" src="https://github.com/user-attachments/assets/d55a2bab-2ea1-4d60-a99d-fa1f63d28383" />
+
+
+
 
 
