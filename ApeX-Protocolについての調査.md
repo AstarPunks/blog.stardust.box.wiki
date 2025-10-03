@@ -12,6 +12,7 @@
  * https://github.com/ApeX-Protocol/apexpro-openapi/blob/main/tests/demo_stark_key_sign.py
  * https://api-docs.pro.apex.exchange/#introduction
  * https://docs.zk.link/
+ * https://www.gate.com/learn/articles/analysis-of-the-top-ten-layer-3-l3-projects/4494
 
 # 競合
 
