@@ -20,3 +20,4 @@
  * https://www.avantisfi.com/
  * https://dydx.trade/
  * https://lighter.xyz/
+ * https://pancakeswap.finance/
