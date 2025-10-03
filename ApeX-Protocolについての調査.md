@@ -19,4 +19,4 @@
  * https://www.asterdex.com/en
  * https://www.avantisfi.com/
  * https://dydx.trade/
-
+ * https://lighter.xyz/
