@@ -18,10 +18,15 @@
 ## HyperLiquid
 
  * 指値の際のコストが0なので短期トレードに向いている
+ * https://hyperfoundation.org/
+ * https://hyperliquid.gitbook.io/hyperliquid-docs
 
 ## Apex Protocol
 
  * zklinkによる複数のチェーンの流動性を束ねているので、成行買いすると必ず成功する
+ * https://www.apex.exchange/
+ * https://apex-pro.gitbook.io/apex-pro/
+
 
 # 便利なTool
 
