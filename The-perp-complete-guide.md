@@ -2,6 +2,8 @@
 
 「perp（パープ）」は、perpetual contract（無期限契約） の略で、暗号資産（仮想通貨）の無期限先物取引を指します。
 
+ * https://www.apex.exchange/blog/detail/Perpetuals-Trading-Strategies-Playbook
+
 # 短期perp向けの手法
 
 | 目的 | 推奨インジケータ構成 |
