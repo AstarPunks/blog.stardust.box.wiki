@@ -290,4 +290,7 @@ def scalp():
 
 <img width="366" height="669" alt="image" src="https://github.com/user-attachments/assets/6e908882-f7ff-4891-a324-90a5a7e6c761" />
 
+ * TIFは基本ALOで刺さらないとにIOCに切り替える
+
+<img width="109" height="118" alt="image" src="https://github.com/user-attachments/assets/dbce404c-c69d-48ae-9652-ee68f14b83e9" />
 
