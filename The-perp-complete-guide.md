@@ -10,7 +10,7 @@
 
 ## Funding Rate（資金調達率）
 
-<img width="159" height="41" alt="image" src="https://github.com/user-attachments/assets/e953822b-90be-48dd-abfc-b0c68d68f55b" />
+<img width="155" height="47" alt="image" src="https://github.com/user-attachments/assets/bdfea4e6-d2dc-4984-824d-e0821db0655a" />
 
 <img width="136" height="63" alt="image" src="https://github.com/user-attachments/assets/013b90f6-d964-480b-97f6-8f4b78f78444" />
 
@@ -24,7 +24,7 @@
 
 ## Open Interest（未決済建玉）
 
-<img width="154" height="49" alt="image" src="https://github.com/user-attachments/assets/b9354e5e-51da-452d-a6b2-f7437a60c50d" />
+<img width="144" height="58" alt="image" src="https://github.com/user-attachments/assets/bdecf0d8-2e94-4d68-8613-4d557e4d77ff" />
 
 <img width="148" height="53" alt="image" src="https://github.com/user-attachments/assets/6be4f1c8-5be1-4c25-8edc-0868b662b8c1" />
 
