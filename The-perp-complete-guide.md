@@ -6,7 +6,11 @@
 
 # perp向けインジケーター
 
+<img width="981" height="55" alt="image" src="https://github.com/user-attachments/assets/1146a29a-f056-4804-8ed9-ec4b12bba569" />
 
+
+
+## Funding Rate（資金調達率）
 
 # 短期perp向けの手法
 
