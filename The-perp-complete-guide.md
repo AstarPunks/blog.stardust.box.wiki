@@ -215,6 +215,73 @@ SMAよりもトレンドの変化に反応が早く、スキャルピングや�
 | デイトレード（15〜60分足） | MACD + RSI + EMA50 + OI |
 | スイング（4H〜1D） | Bollinger + EMA200 + Volume + Funding |
 
+# スキャルピングテンプレート
 
+ * 板の厚さと気配値を見ながら数ティック抜きを狙う。
+ * 指値で入り、すぐ約定しなければキャンセル。
+ * 再度、板の位置を見て指値を再設定。
+ * Post Onlyを使い、常にmaker手数料を狙う。
 
+## 戦略ロジック（概念）
 
+1. 板情報を確認（bid/askの厚み・スプレッド）
+2. 流れの方向を判断（直近のprice momentum）
+3. 有利な価格でPost Only指値注文を出す
+4. 一定時間で約定しなければキャンセル
+5. 板の位置に合わせて再度指値
+6. 利確は＋0.1〜0.3%、損切りは−0.05〜0.1%で即撤退
+
+## 実装テンプレート（擬似コード）
+
+```python
+# Hyperliquid スキャルピング テンプレート (擬似コード)
+
+PAIR = "BTC-PERP"
+LEVERAGE = 10
+ORDER_SIZE = 0.02  # BTCなど少額
+TAKE_PROFIT = 0.001  # +0.1%
+STOP_LOSS = 0.0005   # -0.05%
+TIMEOUT = 2          # 2秒以内に約定しなければキャンセル
+
+def scalp():
+    price = get_orderbook_mid(PAIR)
+    direction = detect_trend(PAIR)  # 簡易トレンド判定
+
+    if direction == "long":
+        order_price = price * (1 - 0.0001)  # 少し下で指値買い
+        place_limit_order(PAIR, "buy", order_price, ORDER_SIZE, post_only=True)
+    else:
+        order_price = price * (1 + 0.0001)  # 少し上で指値売り
+        place_limit_order(PAIR, "sell", order_price, ORDER_SIZE, post_only=True)
+
+    sleep(TIMEOUT)
+    if not is_order_filled():
+        cancel_order(PAIR)
+
+    manage_positions(PAIR, TAKE_PROFIT, STOP_LOSS)
+```
+
+## ⚙️ 実際の操作ポイント（手動派向け）
+
+| 手順 | 操作内容 | ポイント |
+|------|-----------|----------|
+| ① | 板を開いて買い・売りの厚さを観察 | スプレッドが狭いほどスキャ向き |
+| ② | Post OnlyをON | テイカー手数料を避ける |
+| ③ | 板の中で一段下／上に指値を置く | 流動性を奪わずに待機 |
+| ④ | 約定しなければ即キャンセル | 板の動きに追従 |
+| ⑤ | 約定後は即リミット注文を置く | +0.1〜0.3%利確、−0.1%損切り目安 |
+
+## 上級者Tips
+
+ * 反射神経より、ルール固定が重要。
+ * 「1回で抜く幅・撤退幅・時間」を機械的に固定するとブレが減ります。
+ * 取引ログを残す（HyperliquidのAPIで自動化可能）
+ * 勝率よりも「平均損益比」を重視。
+
+## 目安（BTC-PERPの場合）
+
+| 板スプレッド | 取引難易度 | 推奨レバ | 利確幅 |
+|---------------|-------------|-----------|---------|
+| 0.5〜1ドル | 🌱 初心者向け | 5〜10x | 0.1% |
+| 2〜5ドル | ⚙️ 中級 | 10〜20x | 0.2% |
+| 10ドル以上 | ⚡ 高速反応必要 | 20〜50x | 0.3% |
