@@ -96,6 +96,9 @@ RSIは、買われすぎ・売られすぎ を数値化したオシレーター�
 
 ## 出来高（Volume）
 
+<img width="1115" height="105" alt="image" src="https://github.com/user-attachments/assets/2d7f76d8-bf7e-4313-9d96-bba9dedea88c" />
+
+
 出来高は、その時間足でどれだけの取引が行われたか を示します。
 市場参加者の活発さ・勢いを直接示すため、トレンドの信頼性を判断するのに非常に重要です。
 
