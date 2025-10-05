@@ -74,6 +74,9 @@ MACDは「トレンドの方向」と「勢い（モメンタム）」を可視�
 
 # RSI（Relative Strength Index：相対力指数）
 
+<img width="1135" height="219" alt="image" src="https://github.com/user-attachments/assets/0daf08be-2eb3-4399-9149-663aeb51d0e3" />
+
+
 RSIは、買われすぎ・売られすぎ を数値化したオシレーター系インジケーターです。
 価格が上がり続けると数値が上昇し、下がり続けると低下します。
 範囲は 0〜100。
