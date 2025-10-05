@@ -285,3 +285,9 @@ def scalp():
 | 0.5〜1ドル | 🌱 初心者向け | 5〜10x | 0.1% |
 | 2〜5ドル | ⚙️ 中級 | 10〜20x | 0.2% |
 | 10ドル以上 | ⚡ 高速反応必要 | 20〜50x | 0.3% |
+
+## スキャルピングの指値注文
+
+<img width="366" height="669" alt="image" src="https://github.com/user-attachments/assets/6e908882-f7ff-4891-a324-90a5a7e6c761" />
+
+
