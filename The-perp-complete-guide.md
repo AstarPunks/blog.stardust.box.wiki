@@ -4,6 +4,30 @@
 
  * https://www.apex.exchange/blog/detail/Perpetuals-Trading-Strategies-Playbook
 
+# プラットフォームの選定
+
+## HyperLiquid
+
+ * 指値の際のコストが0なので短期トレードに向いている
+ * https://hyperfoundation.org/
+ * https://hyperliquid.gitbook.io/hyperliquid-docs
+
+## Apex Protocol
+
+ * zklinkによる複数のチェーンの流動性を束ねているので、成行買いすると必ず成功する
+ * https://www.apex.exchange/
+ * https://apex-pro.gitbook.io/apex-pro/
+
+
+# 便利なTool
+
+ * https://debank.com/
+ * https://coinmarketcap.com/ja/
+
+# BGM
+
+ * https://www.youtube.com/watch?v=UP4sVlzoO_I
+
 # perp向けインジケーター
 
 <img width="981" height="55" alt="image" src="https://github.com/user-attachments/assets/1146a29a-f056-4804-8ed9-ec4b12bba569" />
@@ -192,28 +216,5 @@ SMAよりもトレンドの変化に反応が早く、スキャルピングや�
 | スイング（4H〜1D） | Bollinger + EMA200 + Volume + Funding |
 
 
-# プラットフォームの選定
-
-## HyperLiquid
-
- * 指値の際のコストが0なので短期トレードに向いている
- * https://hyperfoundation.org/
- * https://hyperliquid.gitbook.io/hyperliquid-docs
-
-## Apex Protocol
-
- * zklinkによる複数のチェーンの流動性を束ねているので、成行買いすると必ず成功する
- * https://www.apex.exchange/
- * https://apex-pro.gitbook.io/apex-pro/
-
-
-# 便利なTool
-
- * https://debank.com/
- * https://coinmarketcap.com/ja/
-
-# BGM
-
- * https://www.youtube.com/watch?v=UP4sVlzoO_I
 
 
