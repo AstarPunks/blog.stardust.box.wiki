@@ -4,6 +4,10 @@
 
  * https://www.apex.exchange/blog/detail/Perpetuals-Trading-Strategies-Playbook
 
+# perp向けインジケーター
+
+
+
 # 短期perp向けの手法
 
 | 目的 | 推奨インジケータ構成 |
