@@ -1,5 +1,14 @@
 # Perp攻略大全
 
+# 短期Perp向けの手法
+
+| 目的 | 推奨インジケータ構成 |
+|------|--------------------|
+| スキャルピング（1〜5分足） | VWAP + EMA20 + Funding Rate |
+| デイトレード（15〜60分足） | MACD + RSI + EMA50 + OI |
+| スイング（4H〜1D） | Bollinger + EMA200 + Volume + Funding |
+
+
 # プラットフォームの選定
 
 ## HyperLiquid
