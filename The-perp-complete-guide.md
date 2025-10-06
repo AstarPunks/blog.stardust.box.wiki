@@ -299,3 +299,8 @@ def scalp():
 
 <img width="109" height="118" alt="image" src="https://github.com/user-attachments/assets/dbce404c-c69d-48ae-9652-ee68f14b83e9" />
 
+# 参考文献
+
+ * https://web.archive.org/web/20060801000000*/http://blog.livedoor.jp/tesuta1
+
+
