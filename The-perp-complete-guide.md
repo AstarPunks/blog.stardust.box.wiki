@@ -4,12 +4,12 @@
 
  * https://www.apex.exchange/blog/detail/Perpetuals-Trading-Strategies-Playbook
 
-# perpは資金調達率という発明によって生まれた
-
+perpはspotなどと違い、実際のtokenと紐づかず、トレーダーのポジション(ロング or ショート)から損益が生まれるゼロサムゲームです。
+perpは資金調達率という発明によって、2020年ごろに生まれました。
 
  * https://www.apex.exchange/blog/detail/perpetual-futures-trading-funding-rate
 
-
+これによって、株のトレードなどで用いられていたデイトレやスイングの手法が適用しづらくなっています。
 
 # プラットフォームの選定
 
