@@ -7,7 +7,7 @@
 # perpは資金調達率という発明によって生まれた
 
 
- * https://www.apex.exchange/blog/detail/funding-rate-trends-for-better-entires
+ * https://www.apex.exchange/blog/detail/perpetual-futures-trading-funding-rate
 
 
 
