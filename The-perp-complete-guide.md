@@ -4,6 +4,11 @@
 
  * https://www.apex.exchange/blog/detail/Perpetuals-Trading-Strategies-Playbook
 
+# perpは資金調達率という発明によって生まれた
+
+
+ * https://www.apex.exchange/blog/detail/funding-rate-trends-for-better-entires
+
 
 
 # プラットフォームの選定
