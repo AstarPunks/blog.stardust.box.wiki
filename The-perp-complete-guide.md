@@ -4,6 +4,8 @@
 
  * https://www.apex.exchange/blog/detail/Perpetuals-Trading-Strategies-Playbook
 
+
+
 # プラットフォームの選定
 
 ## HyperLiquid
@@ -302,5 +304,4 @@ def scalp():
 # 参考文献
 
  * https://web.archive.org/web/20060801000000*/http://blog.livedoor.jp/tesuta1
-
-
+ * https://qiita.com/tikeda123/items/3f4dd42c8f57333deeaf
